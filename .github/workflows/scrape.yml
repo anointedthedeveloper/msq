@@ -1,7 +1,7 @@
 name: Scrape Past Questions
 
 on:
-  # Runs daily at 2am UTC — scrapes all subjects to pick up new questions
+  # Runs daily at 2am UTC — checks all subjects for new questions
   # Note: GitHub only activates scheduled runs after the workflow has been
   # triggered manually at least once.
   schedule:
@@ -70,11 +70,29 @@ jobs:
           TOTAL_NEW=0
           FAILED_SUBJECTS=""
 
+          # Reading all 64,000+ questions' listing pages takes hours, so the daily
+          # run checks only this year and last year. A manual run checks everything.
+          YEARS=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            THIS_YEAR=$(date -u +%Y)
+            YEARS="$((THIS_YEAR - 1)) $THIS_YEAR"
+          fi
+
+          scrape() {
+            if [ -z "$YEARS" ]; then
+              python scraper.py --subject "$1" $PAGES_ARG
+              return
+            fi
+            for Y in $YEARS; do
+              python scraper.py --subject "$1" --year "$Y" $PAGES_ARG || return 1
+            done
+          }
+
           for SUBJECT in $SUBJECTS; do
             echo ""
             echo "Subject: $SUBJECT"
 
-            if python scraper.py --subject "$SUBJECT" $PAGES_ARG; then
+            if scrape "$SUBJECT"; then
               echo "Scrape OK: $SUBJECT"
             else
               echo "::warning::Scrape failed for $SUBJECT"

@@ -19,7 +19,7 @@ from pathlib import Path
 
 QUESTIONS_DIR = "questions"
 
-KNOWN_EXAM_TYPES = {"JAMB", "WAEC", "NECO", "NABTEB", "GCE", ""}
+KNOWN_EXAM_TYPES = {"JAMB", "WAEC", "NECO", "NABTEB", "GCE", "PRACTICE", ""}
 YEAR_RE   = re.compile(r"^\d{4}$")
 ANSWER_RE = re.compile(r"^[A-E]$")
 
