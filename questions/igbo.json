@@ -6785,13 +6785,14 @@
     "exam_year": "2026",
     "question": "Kedu okwu ndị a nwere otu udaume (vowel sound) na mmalite ha?",
     "options": {
+      "A": "Ụlọ na Ụzọ",
       "B": "Ụlọ na Ego",
       "C": "Akpa na Ọku",
       "D": "Oke na Uche"
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "B",
+    "correct_answer": "A",
     "explanation": "Both words begin with the same vowel sound, making them suitable examples for identifying identical initial vowel sounds in\nIgbo phonology.",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",
@@ -7206,6 +7207,7 @@
     "options": {
       "A": "Omụma",
       "B": "Ọmụmà",
+      "C": "Ọmuma",
       "D": "Ọmụma"
     },
     "image_url": "",

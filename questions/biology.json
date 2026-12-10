@@ -107690,7 +107690,8 @@
     "options": {
       "A": "continuous variation",
       "B": "discontinuous variation",
-      "C": "heredity"
+      "C": "heredity",
+      "D": "mutation"
     },
     "image_url": "",
     "image_cloudinary": "",
@@ -107709,12 +107710,13 @@
     "question": "The vertebra that aids respiration through the rib cage with muscles attached is",
     "options": {
       "A": "lumbar",
+      "B": "thoracic",
       "C": "pelvic",
       "D": "caudal"
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "A",
+    "correct_answer": "B",
     "explanation": "The thoracic vertebrae are the 12 vertebrae (T1–T12) form the back part of the rib cage and have special costal facets that articulate with the ribs, providing attachment points for muscles and structures involved in respiration.",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",

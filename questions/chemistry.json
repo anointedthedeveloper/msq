@@ -92117,7 +92117,7 @@
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "",
+    "correct_answer": "B",
     "explanation": "This question requires the application of Graham's Law of Diffusion, which states that the rate of diffusion of a gas is inversely proportional to the square root of its density.\nGiven:\nVolume of gas 1 = 30 cm\\(^3\\) , Time of diffusion of gas 1 = Time of gas diffusion of gas 2 = 10 seconds\nVolume of gas 2 = ?\nAlso, density of gas 1 = d\\(_1\\)\ndensity of gas 2 = 4 x d\\(_1\\) = 4d\\(_1\\)\nAccording to Graham's law, \\(\\frac{R_1}{R_2}\\) = \\(\\sqrt{\\frac{d_2}{d_1}}\\)\nHowever, Since rate equals volume divided by time (R = \\(\\frac{V}{t}\\)) and the time is the same for both gases (10 seconds), the ratio of rates equals the ratio of volumes:\n\\(\\frac{V_1}{V_2}\\) = \\(\\sqrt{\\frac{d_2}{d_1}}\\)\n\\(\\frac{30}{V_2}\\) = \\(\\sqrt{\\frac{4d_1}{d_1}}\\)\n\\(\\frac{30}{V_2}\\) = \\(\\sqrt{\\frac{4}{1}}\\)\n\\(\\frac{30}{V_2}\\) = 2\n2V\\(_2\\) = 30\nV\\(_2\\) = \\(\\frac{30}{2}\\)\nV\\(_2\\) = 15 cm\\(^3\\)",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",

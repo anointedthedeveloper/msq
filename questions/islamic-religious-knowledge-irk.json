@@ -37846,6 +37846,7 @@
     "question": "Laylatul-Qadr is described in the Qur'an as a night",
     "options": {
       "A": "observed only by prophets",
+      "B": "on which fasting is forbidden",
       "C": "on which Hajj begins",
       "D": "better than a thousand months"
     },
@@ -38061,7 +38062,7 @@
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "",
+    "correct_answer": "D",
     "explanation": "The Qur'an is a comprehensive guide for all aspects of life. Allah describes it as guidance for mankind in Qur'an 2:2,\n16:89, and 17:9.",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",

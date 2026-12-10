@@ -57089,7 +57089,7 @@
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "",
+    "correct_answer": "D",
     "explanation": "Upland rice is grown on non-flooded, well-drained fields where continuous standing water is neither available nor suitable. On\nsuch land, irrigation is typically applied by distributing water over the soil surface using sprinklers, which simulate rainfall and\nsuit sloping or upland conditions. Flooding irrigation is generally used for lowland or paddy rice in bunded fields that can hold\nstanding water, not for upland rice. Drip and underground methods are not standard for field-scale upland rice due to cost and\nmanagement requirements. Therefore, the method that correctly matches upland conditions is the use of sprinklers.\nSprinkler irrigation is a method where water is sprayed into the air and allowed to fall on crops like rainy. It is well adapted to\nundulating or sloping terrains and lighter soils, which characterize many upland rice environments.",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",
@@ -58637,12 +58637,13 @@
     "question": "One of the following IS NOT a recommended fish species for culture purposes",
     "options": {
       "A": "Common Carp",
+      "B": "Mackerel",
       "C": "Lung Fish",
       "D": "Cat Fish"
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "A",
+    "correct_answer": "B",
     "explanation": "For culture (fish farming) in freshwater or brackish water ponds, common recommended species include catfish and common\ncarp. Lungfish may be locally cultured in some regions, but is at least a freshwater fish. Mackerel, however, is a marine pelagic fish\nthat is not used in pond or inland aquaculture; it is harvested by capture fisheries in the open sea. Therefore, the option\nmentioning mackerel is the one that is not a recommended fish species for culture purposes.",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",

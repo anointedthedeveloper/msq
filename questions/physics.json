@@ -101070,12 +101070,13 @@
     "question": "A violin of length 120 cm and frequency 400 Hz was set into vibration. Calculate the velocity of the wave.",
     "options": {
       "A": "240 ms\\(^{-1}\\)",
+      "B": "960 ms\\(^{-1}\\)",
       "C": "480 ms\\(^{-1}\\)",
       "D": "120 ms\\(^{-1}\\)"
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "A",
+    "correct_answer": "B",
     "explanation": "For the fundamental, the string length is half a wavelength:\nL = \\(\\frac{λ}{2}\\), so λ = 2L = 2 × 1.20 m = 2.40 m\nv = f λ = 400 Hz × 2.40 m = 960 m/s",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",
@@ -101537,7 +101538,7 @@
     },
     "image_url": "",
     "image_cloudinary": "",
-    "correct_answer": "",
+    "correct_answer": "D",
     "explanation": "Relative velocity = velocity of the first car − velocity of the second car. Taking east as positive:\n20 − 12 = + 8 m s\\(^{-1}\\), which is 8 m s\\(^{-1}\\) east.\nThe first car is pulling ahead of the second, so from the second car’s point of view, it moves away eastwards at 8 m s\\(^{-1}\\).",
     "explanation_image_url": "",
     "explanation_image_cloudinary": "",
