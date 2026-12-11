@@ -94941,5 +94941,26 @@
     "explanation_image_cloudinary": "",
     "url": "https://myschool.ng/classroom/mathematics/78733",
     "passage": ""
+  },
+  {
+    "id": 64841,
+    "subject": "mathematics",
+    "exam_type": "WAEC",
+    "exam_year": "2022",
+    "question": "Find ∠OSN",
+    "options": {
+      "A": "36º",
+      "B": "42º",
+      "C": "54º",
+      "D": "72º"
+    },
+    "image_url": "https://myschool.ng/storage/classroom/j1iiqWc4O6n2IVU2CHOeCpt9SUDJbPBdI2S7bBDr.jpeg",
+    "image_cloudinary": "",
+    "correct_answer": "A",
+    "explanation": "The sum of angles in a triangle = 180º\n(180 - 108)º = 72º\nIsosceles triangle has both two equal sides and two equal angles.\n∠OSN = \\(\\frac{72}{2}\\)\n= 36º",
+    "explanation_image_url": "",
+    "explanation_image_cloudinary": "",
+    "url": "https://myschool.ng/classroom/mathematics/64841",
+    "passage": ""
   }
 ]

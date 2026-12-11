@@ -102762,5 +102762,27 @@
     "explanation_image_cloudinary": "",
     "url": "https://myschool.ng/classroom/physics/79051",
     "passage": ""
+  },
+  {
+    "id": 42838,
+    "subject": "physics",
+    "exam_type": "NECO",
+    "exam_year": "2001",
+    "question": "If N.E.P.A. charges 65 kobo per kilowatt-hour for electricity supplied to consumers, what bill would an electric iron rated at 750 watts attract when used for 24 hours?",
+    "options": {
+      "A": "N9.70",
+      "B": "N11.70",
+      "C": "N12.40",
+      "D": "N15.90",
+      "E": "N17.60"
+    },
+    "image_url": "",
+    "image_cloudinary": "",
+    "correct_answer": "B",
+    "explanation": "",
+    "explanation_image_url": "",
+    "explanation_image_cloudinary": "",
+    "url": "https://myschool.ng/classroom/physics/42838",
+    "passage": ""
   }
 ]
